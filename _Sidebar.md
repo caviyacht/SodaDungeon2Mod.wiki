@@ -23,3 +23,7 @@
 - [[Title Screen|Beta Features#title-screen]]
 
 ### Deprecated
+
+- [[Adventure HUD UI|DeprecatedFeatures#adventure-hud-ui]]
+- [[Battle Credits UI|DeprecatedFeatures#battle-credits-ui]]
+- [[Scripts UI|DeprecatedFeatures#scripts-ui]]
