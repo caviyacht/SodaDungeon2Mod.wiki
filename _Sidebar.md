@@ -24,6 +24,6 @@
 
 ### Deprecated
 
-- [[Adventure HUD UI|DeprecatedFeatures#adventure-hud-ui]]
-- [[Battle Credits UI|DeprecatedFeatures#battle-credits-ui]]
-- [[Scripts UI|DeprecatedFeatures#scripts-ui]]
+- [[Adventure HUD UI|Deprecated Features#adventure-hud-ui]]
+- [[Battle Credits UI|Deprecated Features#battle-credits-ui]]
+- [[Scripts UI|Deprecated Features#scripts-ui]]
