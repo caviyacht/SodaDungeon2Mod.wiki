@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Instructions]]
+  - [[Versions|Instructions#versions]]
   - [[Installing|Instructions#installing-caviar]]
   - [[Uninstalling|Instructions#uninstalling-caviar]]
 - [[FAQ]]
