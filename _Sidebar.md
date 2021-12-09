@@ -3,7 +3,7 @@
 - [[Home]]
 - [[Instructions]]
   - [[Installing|Instructions#installing-caviar]]
-  - [[Uninstalling|Instructions#unsintalling-caviar]]
+  - [[Uninstalling|Instructions#uninstalling-caviar]]
 - [[FAQ]]
 
 ## Features
