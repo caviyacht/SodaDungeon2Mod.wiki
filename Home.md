@@ -1,1 +1,1 @@
-Welcome to the SodaDungeon2Mod wiki!
+Hey look, I created a wiki... or something.
