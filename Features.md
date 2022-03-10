@@ -33,6 +33,11 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
   - Only displays in the dungeon
   - Click the dungeon floor number to toggle
 
+#### Natural Warps + Foretelled Warps
+
+  - Displays the current natural/foretelled warps per hour
+  - Click the floors per hour to toggle
+
 > ℹ️ Due to the nature of the exponential scaling in the Primal Lands, the Castle Equivalent Floor might not update all the time, or it might look slightly off.
 
 #### Gold per Hour (GPH)
@@ -63,7 +68,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 #### Heals/Cleanses per Hour (HPH)
 
   - Displays the current group heals and cleanses per hour
-  - Format: `{group_heals}/{cleanses}`
+  - Format: `{group_heals}/{cleanses}/{healing_fairies}`
     - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH`
   - Only displays when you have group healed or cleansed
   - Click the `GPH` or `CPH` line to toggle
@@ -85,10 +90,11 @@ The following features update the adventure results screen.
 ### Enemies Killed
 
 - Displays the breakdown of enemies killed by type
-  - Format: `{norm}/{mini}/{boss}`
+  - Format: `{norm}/{mini}/{boss}/{dimension}`
     - `{norm}` are the normal everyday mobs
     - `{mini}` are the mini-bosses
     - `{boss}` are the bosses
+    - `{dimension}` are the dimension bosses
   - Example: `123/45/6`
 
 ### Floors Completed
