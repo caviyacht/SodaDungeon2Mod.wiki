@@ -26,19 +26,16 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 ### Toggleable
 
-#### Castle Equivalent Floor (CEF) / Primal Lands Equivalent Floor (PEF)
+#### Average Warp Bonus (AWB)
 
-  - Displays the current Castle/Primal Lands equivalent floor for the current dungeon floor
-    - Example: `CEF 123,456` or `PEF 123,456`
-  - Only displays in the dungeon
+  - Displays the current average warp bonus (from Time Sword)
+    - Example: `123,456 | 12 AWB`
   - Click the dungeon floor number to toggle
 
-#### Natural Warps + Foretelled Warps
+#### Natural Warps + Foretelled Warps + Missed Warps
 
-  - Displays the current natural/foretelled warps per hour
+  - Displays the current natural/foretelled/missed warps per hour
   - Click the floors per hour to toggle
-
-> ℹ️ Due to the nature of the exponential scaling in the Primal Lands, the Castle Equivalent Floor might not update all the time, or it might look slightly off.
 
 #### Gold per Hour (GPH)
 
@@ -76,12 +73,6 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 ## Adventure Character UI
 
 The following features update the character display while in the dungeon.
-
-### Character HP/MP Stats
-
-- Displays the abbreviated number for HP and MP
-  - Example: `123.4 q`
-- Characters on the right have had their stats moved slightly to the left
 
 ## Adventure Results UI
 
@@ -125,11 +116,6 @@ The following features update the relic screen.
 - +10k button
 - +100k button
 - +1M button
-- MAX button
-
-> ℹ️ The +1M and MAX buttons use an estimation equation to quickly determine the cost. This will cost _slightly_ more than normal, but is totally worth it.
-> 
-> See the [remarks](#remarks) section.
 
 ## Scripts UI
 
