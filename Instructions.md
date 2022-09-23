@@ -10,8 +10,8 @@ There are two versions of Caviar: `Live` and `Beta`. The `Live` version will be 
 
 > ℹ️ If there is a current beta going on, the Live version will not be updated during that time.
 
-- Current Live Version: [Caviar-117.3](https://github.com/caviyacht/SodaDungeon2Mod/releases/tag/v1.2.1b117-3)
-- Current Beta Version: [Caviar-120.6](https://github.com/caviyacht/SodaDungeon2Mod/releases/tag/v1.2.2b120-6)
+- Current Live Version: [Caviar-125.1](https://github.com/caviyacht/SodaDungeon2Mod/releases/tag/v1.2.2b125-1)
+- Current Beta Version: n/a
 
 > ℹ️ Caviar's versioning is based on the game's build number (not the game's version).
 >
