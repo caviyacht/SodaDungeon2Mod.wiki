@@ -95,10 +95,6 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays after: `HPH`
 - Click the `GPH` or `CPH` line to toggle
 
-## Adventure Character UI
-
-The following features update the character display while in the dungeon.
-
 ## Adventure Results UI
 
 The following features update the adventure results screen.
