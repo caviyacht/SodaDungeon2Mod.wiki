@@ -58,17 +58,25 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 #### Relics per Hour (RPH)
 
   - Displays the current leveled relics per hour from Stein
-    - Example: `123 RPH` or `123 HPH | 123 RPH`
-  - Only displays when Stein has leved a relic
+    - Example: `123 RPH`
+  - Only displays when Stein has leveled a relic
   - Click the `GPH` or `CPH` line to toggle
 
-#### Heals/Cleanses per Hour (HPH)
+#### Heals/Cleanses/Fairies per Hour (HPH)
 
   - Displays the current group heals and cleanses per hour
-  - Format: `{group_heals}/{cleanses}/{healing_fairies}`
-    - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH`
-  - Only displays when you have group healed or cleansed
+  - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
+    - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
+  - Only displays when you have group healed, cleansed, or fairied
   - Click the `GPH` or `CPH` line to toggle
+
+#### Ambushes per Hour (APH)
+
+- Displays the current ambushes per hour
+- Format: `{ambushes_per_hour} APH`
+  - Example: `123 APH`
+- Only displays when an ambush has occurred
+- Click the `GPH` or `CPH` line to toggle
 
 ## Adventure Character UI
 
