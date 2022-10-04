@@ -79,7 +79,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 #### Group Heals/Cleanses/Healing Fairies per Hour (HPH)
 
-- Displays the current group heals and cleanses per hour
+- Displays the current group heals, cleanses, and healing fairies per hour
 - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
   - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
 - Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
