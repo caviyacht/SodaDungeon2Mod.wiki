@@ -77,7 +77,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays after: `CPH`
 - Click the `GPH` or `CPH` line to toggle
 
-#### Heals/Cleanses/Fairies per Hour (HPH)
+#### Group Heals/Cleanses/Healing Fairies per Hour (HPH)
 
 - Displays the current group heals and cleanses per hour
 - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
