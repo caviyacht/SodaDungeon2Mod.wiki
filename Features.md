@@ -28,7 +28,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
   - Example: `1234/567 FPH`
 - Only displays `{floors_per_hour_minus_warps}` when a warp has been taken at least once
 
-> ℹ️ Requires the [Floors per Hour Oddity](https://soda-dungeon-2.fandom.com/wiki/Wizard%27s_Hut).
+> ℹ️ Requires the [Floors per Hour Oddity](https://soda-dungeon-2.fandom.com/wiki/Wizard%27s_Hut#fph_counter).
 
 ### Toggleable
 
@@ -82,7 +82,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays the current group heals, cleanses, and healing fairies per hour
 - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
   - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
-- Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
+- Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills#GroupHeal), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills#Cleanse), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
 - Displays a `-` for values that haven't been set yet
 - Click the `GPH` or `CPH` line to toggle
 
@@ -106,7 +106,7 @@ The following features update the adventure results screen.
     - `{norm}` are the normal everyday mobs
     - `{mbos}` are the mini-bosses
     - `{boss}` are the bosses
-    - `{dbos}` are the dimension bosses
+    - `{dbos}` are the [Dimension Bosses](https://soda-dungeon-2.fandom.com/wiki/Dimensions#Dimension_Bosses)
   - Example: `123/45/6` or `-/-/-/1`
 
 ### Floors Completed
