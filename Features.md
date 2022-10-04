@@ -10,14 +10,14 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current warp bonus next to the dungeon floor number
 - Format: `{floor} (+{bonus_warps})`
-  - Example: `123,456 (+123)`
+  - Example: `69,420,420 (+123)`
 - Only displays if there are currently pending bonus warps
 
 #### Elapsed Dungeon Time
 
 - Displays the current elapsed adventure time next to the dungeon floor number
 - Format: `{floor} | {hour}:{minute}:{second}`
-  - Example: `123,456 | 01:23:45`
+  - Example: `69,420,420 | 69:42:00`
 
 > ℹ️ Only updates once per floor.
 
@@ -25,7 +25,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays both FPH and FPH-warps at the same time
 - Format: `{floors_per_hour}/{floors_per_hour_minus_warps} FPH`
-  - Example: `1234/567 FPH`
+  - Example: `10,100/2,800 FPH`
 - Only displays `{floors_per_hour_minus_warps}` when a warp has been taken at least once
 
 > ℹ️ Requires the [Floors per Hour Oddity](https://soda-dungeon-2.fandom.com/wiki/Wizard%27s_Hut#fph_counter).
@@ -36,7 +36,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current average warp bonus (from [Sword of Space and Time](https://soda-dungeon-2.fandom.com/wiki/Sword_of_Space_and_Time))
 - Format: `{floor} | {average_warp_bonus} AWB`
-  - Example: `123,456 | 12 AWB`
+  - Example: `69,420,420 | 5 AWB`
 - Only displays if there is a current average warp bonus
 - Click the dungeon floor number to toggle
 
@@ -53,7 +53,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current earned gold per hour
 - Format: `{gold_per_hour} GPH`
-  - Example: `123.4 k GPH`
+  - Example: `2.60 s GPH`
 - Only displays in the dungeon
 
 > ℹ️ The gold per hour is calculated by taking the current earned gold and dividing it by the current adventure elapsed time. This ends up just being an average and is ok for the Castle.
@@ -64,7 +64,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current earned battle credits per hour
 - Format: `{credits_per_hour} CPH`
-  - Example: `123 CPH`
+  - Example: `15,300 CPH`
 - Only displays when you have earned [Battle Credits](https://soda-dungeon-2.fandom.com/wiki/Currencies#Battle_Credits)
 - Displays after: `GPH`
 
@@ -72,7 +72,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current leveled relics per hour from [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein)
 - Format: `{relics_per_hour} RPH`
-  - Example: `123 RPH`
+  - Example: `69 RPH`
 - Only displays when [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein) has leveled a relic
 - Displays after: `CPH`
 - Click the `GPH` or `CPH` line to toggle
@@ -81,7 +81,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current group heals, cleanses, and healing fairies per hour
 - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
-  - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
+  - Example: `15 HPH` or `15/8 HPH` or `-/8 HPH` or `0/8 HPH` or `-/-/1 HPH` or `<insert-variation-here>`
 - Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills#GroupHeal), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills#Cleanse), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
 - Displays a `-` for values that haven't been set yet
 - Click the `GPH` or `CPH` line to toggle
@@ -90,7 +90,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current ambushes per hour
 - Format: `{ambushes_per_hour} APH`
-  - Example: `123 APH`
+  - Example: `156 APH`
 - Only displays when an [Ambush](https://soda-dungeon-2.fandom.com/wiki/Combat#Ambushes) has occurred
 - Displays after: `HPH`
 - Click the `GPH` or `CPH` line to toggle
