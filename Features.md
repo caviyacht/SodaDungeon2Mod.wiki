@@ -65,7 +65,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays the current earned battle credits per hour
 - Format: `{credits_per_hour} CPH`
   - Example: `123 CPH`
-- Only displays when you have earned battle credits
+- Only displays when you have earned [Battle Credits](https://soda-dungeon-2.fandom.com/wiki/Currencies#Battle_Credits)
 - Displays after: `GPH`
 
 #### Relics per Hour (RPH)
