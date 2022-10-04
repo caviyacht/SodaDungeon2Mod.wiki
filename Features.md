@@ -55,7 +55,6 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Format: `{gold_per_hour} GPH`
   - Example: `123.4 k GPH`
 - Only displays in the dungeon
-- Displayed by default
 
 > ℹ️ The gold per hour is calculated by taking the current earned gold and dividing it by the current adventure elapsed time. This ends up just being an average and is ok for the Castle.
 > 
@@ -65,9 +64,9 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 - Displays the current earned battle credits per hour
 - Format: `{credits_per_hour} CPH`
-  - Example: `123 CPH` or `123.4 k GPH | 123 CPH`
+  - Example: `123 CPH`
 - Only displays when you have earned battle credits
-- Displayed by default
+- Displays after: `GPH`
 
 #### Relics per Hour (RPH)
 
@@ -75,6 +74,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Format: `{relics_per_hour} RPH`
   - Example: `123 RPH`
 - Only displays when Stein has leveled a relic
+- Displays after: `CPH`
 - Click the `GPH` or `CPH` line to toggle
 
 #### Heals/Cleanses/Fairies per Hour (HPH)
@@ -92,6 +92,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Format: `{ambushes_per_hour} APH`
   - Example: `123 APH`
 - Only displays when an ambush has occurred
+- Displays after: `HPH`
 - Click the `GPH` or `CPH` line to toggle
 
 ## Adventure Character UI
@@ -105,12 +106,12 @@ The following features update the adventure results screen.
 ### Enemies Killed
 
 - Displays the breakdown of enemies killed by type
-  - Format: `{norm}/{mini}/{boss}/{dimension}`
+  - Format: `{norm}/{mbos}/{boss}/{dbos}`
     - `{norm}` are the normal everyday mobs
-    - `{mini}` are the mini-bosses
+    - `{mbos}` are the mini-bosses
     - `{boss}` are the bosses
-    - `{dimension}` are the dimension bosses
-  - Example: `123/45/6`
+    - `{dbos}` are the dimension bosses
+  - Example: `123/45/6` or `-/-/-/1`
 
 ### Floors Completed
 
@@ -118,18 +119,18 @@ The following features update the adventure results screen.
   - Format: `{completed}/{warps}/{bonus}`
     - `completed` are the floors completed (previous behavior)
     - `warps` are the floors that were warped (does not include bonus)
-    - `bonus` are the floors that were warped from the Sword of Space and Time
+    - `bonus` are the floors that were warped from the [Sword of Space and Time](https://soda-dungeon-2.fandom.com/wiki/Sword_of_Space_and_Time)
   - Example: `123/45/6`
-- Only displays warps when warping
-- Only displays bonus when warping and using the Sword of Space and Time
+- Only displays `{warps}` when warping
+- Only displays `{bonus}` when warping and using the [Sword of Space and Time](https://soda-dungeon-2.fandom.com/wiki/Sword_of_Space_and_Time)
 
 ## Currency HUD
 
-The following features update the currency hud (bottom of screen).
+The following features update the currency HUD (bottom of screen).
 
 ### Battle Credits
 
-- Displays the current battle credits alongside gold/keys/caps/essence
+- Displays the current battle credits alongside gold, keys, caps/essence.
 
 ## Relic UI
 
