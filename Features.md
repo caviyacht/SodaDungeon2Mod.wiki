@@ -91,7 +91,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays the current ambushes per hour
 - Format: `{ambushes_per_hour} APH`
   - Example: `123 APH`
-- Only displays when an ambush has occurred
+- Only displays when an [Ambush](https://soda-dungeon-2.fandom.com/wiki/Combat#Ambushes) has occurred
 - Displays after: `HPH`
 - Click the `GPH` or `CPH` line to toggle
 
