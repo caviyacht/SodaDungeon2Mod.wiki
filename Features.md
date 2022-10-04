@@ -8,19 +8,25 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 #### Warp Bonus Counter (from Sword of Space and Time)
 
-  - Displays the current warp bonus next to the dungeon floor number
-    - Example: `123,456 (+123)`
-  - Only displays if there are currently pending bonus warps
+- Displays the current warp bonus next to the dungeon floor number
+- Format: `{floor} (+{bonus_warps})`
+  - Example: `123,456 (+123)`
+- Only displays if there are currently pending bonus warps
 
 #### Elapsed Dungeon Time
 
-  - Displays the current elapsed adventure time next to the dungeon floor number
-    - Example: `123,456 | 01:23:45`
+- Displays the current elapsed adventure time next to the dungeon floor number
+- Format: `{floor} | {hour}:{minute}:{second}`
+  - Example: `123,456 | 01:23:45`
+
+> ℹ️ Only updates once per floor.
 
 #### Floors per Hour (FPH)
 
-  - Displays both FPH and FPH-warps at the same time
-    - Example: `1234/567 FPH`
+- Displays both FPH and FPH-warps at the same time
+- Format: `{floors_per_hour}/{floors_per_hour_minus_warps} FPH`
+  - Example: `1234/567 FPH`
+- Only displays `{floors_per_hour_minus_warps}` when a warp has been taken at least once
 
 > ℹ️ Requires the Floors per Hour Oddity.
 
@@ -28,21 +34,28 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 #### Average Warp Bonus (AWB)
 
-  - Displays the current average warp bonus (from Time Sword)
-    - Example: `123,456 | 12 AWB`
-  - Click the dungeon floor number to toggle
+- Displays the current average warp bonus (from Time Sword)
+- Format: `{floor} | {average_warp_bonus} AWB`
+  - Example: `123,456 | 12 AWB`
+- Only displays when wielding the Time Sword
+- Click the dungeon floor number to toggle
 
 #### Natural Warps + Foretelled Warps + Missed Warps
 
-  - Displays the current natural/foretelled/missed warps per hour
-  - Click the floors per hour to toggle
+- Displays the current natural/foretelled/non-warps per hour
+- Format: `{natural_warps}/{foretelled_warps}/{non_warps}` WPH
+  - Example: `2/330/8 WPH`
+- Only displays when at least one portal has appeared
+- Displays a `-` for values that haven't been set yet
+- Click the floors per hour to toggle
 
 #### Gold per Hour (GPH)
 
-  - Displays the current earned gold per hour
-    - Example: `123.4 k GPH`
-  - Only displays in the dungeon
-  - Displayed by default
+- Displays the current earned gold per hour
+- Format: `{gold_per_hour} GPH`
+  - Example: `123.4 k GPH`
+- Only displays in the dungeon
+- Displayed by default
 
 > ℹ️ The gold per hour is calculated by taking the current earned gold and dividing it by the current adventure elapsed time. This ends up just being an average and is ok for the Castle.
 > 
@@ -50,25 +63,28 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 #### Battle Credits per Hour (CPH)
 
-  - Displays the current earned battle credits per hour
-    - Example: `123 CPH` or `123.4 k GPH | 123 CPH`
-  - Only displays when you have earned battle credits
-  - Displayed by default
+- Displays the current earned battle credits per hour
+- Format: `{credits_per_hour} CPH`
+  - Example: `123 CPH` or `123.4 k GPH | 123 CPH`
+- Only displays when you have earned battle credits
+- Displayed by default
 
 #### Relics per Hour (RPH)
 
-  - Displays the current leveled relics per hour from Stein
-    - Example: `123 RPH`
-  - Only displays when Stein has leveled a relic
-  - Click the `GPH` or `CPH` line to toggle
+- Displays the current leveled relics per hour from Stein
+- Format: `{relics_per_hour} RPH`
+  - Example: `123 RPH`
+- Only displays when Stein has leveled a relic
+- Click the `GPH` or `CPH` line to toggle
 
 #### Heals/Cleanses/Fairies per Hour (HPH)
 
-  - Displays the current group heals and cleanses per hour
-  - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
-    - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
-  - Only displays when you have group healed, cleansed, or fairied
-  - Click the `GPH` or `CPH` line to toggle
+- Displays the current group heals and cleanses per hour
+- Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
+  - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
+- Only displays when you have group healed, cleansed, or healing fairy
+- Displays a `-` for values that haven't been set yet
+- Click the `GPH` or `CPH` line to toggle
 
 #### Ambushes per Hour (APH)
 
