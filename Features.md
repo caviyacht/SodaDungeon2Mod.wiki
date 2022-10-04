@@ -6,7 +6,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 ### Always-on
 
-#### Warp Bonus Counter (from Sword of Space and Time)
+#### Warp Bonus Counter (from [Sword of Space and Time](https://soda-dungeon-2.fandom.com/wiki/Sword_of_Space_and_Time))
 
 - Displays the current warp bonus next to the dungeon floor number
 - Format: `{floor} (+{bonus_warps})`
@@ -28,16 +28,16 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
   - Example: `1234/567 FPH`
 - Only displays `{floors_per_hour_minus_warps}` when a warp has been taken at least once
 
-> ℹ️ Requires the Floors per Hour Oddity.
+> ℹ️ Requires the [Floors per Hour Oddity](https://soda-dungeon-2.fandom.com/wiki/Wizard%27s_Hut).
 
 ### Toggleable
 
 #### Average Warp Bonus (AWB)
 
-- Displays the current average warp bonus (from Time Sword)
+- Displays the current average warp bonus (from [Sword of Space and Time](https://soda-dungeon-2.fandom.com/wiki/Sword_of_Space_and_Time))
 - Format: `{floor} | {average_warp_bonus} AWB`
   - Example: `123,456 | 12 AWB`
-- Only displays when wielding the Time Sword
+- Only displays if there is a current average warp bonus
 - Click the dungeon floor number to toggle
 
 #### Natural Warps + Foretelled Warps + Missed Warps
