@@ -45,7 +45,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays the current natural/foretelled/non-warps per hour
 - Format: `{natural_warps}/{foretelled_warps}/{non_warps}` WPH
   - Example: `2/330/8 WPH`
-- Only displays when at least one portal has appeared
+- Only displays when at least one [Portal](https://soda-dungeon-2.fandom.com/wiki/The_Castle#Portals) has appeared
 - Displays a `-` for values that haven't been set yet
 - Click the floors per hour to toggle
 
@@ -70,10 +70,10 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 
 #### Relics per Hour (RPH)
 
-- Displays the current leveled relics per hour from Stein
+- Displays the current leveled relics per hour from [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein)
 - Format: `{relics_per_hour} RPH`
   - Example: `123 RPH`
-- Only displays when Stein has leveled a relic
+- Only displays when [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein) has leveled a relic
 - Displays after: `CPH`
 - Click the `GPH` or `CPH` line to toggle
 
@@ -82,7 +82,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Displays the current group heals and cleanses per hour
 - Format: `{group_heals}/{cleanses}/{healing_fairies} HPH`
   - Example: `123 HPH` or `123/4 HPH` or `0/123 HPH` or `-/-/1 HPH`
-- Only displays when you have group healed, cleansed, or healing fairy
+- Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
 - Displays a `-` for values that haven't been set yet
 - Click the `GPH` or `CPH` line to toggle
 
