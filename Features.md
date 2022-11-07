@@ -40,7 +40,7 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Only displays if there is a current average warp bonus
 - Click the dungeon floor number to toggle
 
-#### Natural Warps + Foretelled Warps + Missed Warps
+#### Natural Warps + Foretelled Warps + Missed Warps per Hour (WPH)
 
 - Displays the current natural/foretelled/non-warps per hour
 - Format: `{natural_warps}/{foretelled_warps}/{non_warps}` WPH
@@ -48,6 +48,15 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Only displays when at least one [Portal](https://soda-dungeon-2.fandom.com/wiki/The_Castle#Portals) has appeared
 - Displays a `-` for values that haven't been set yet
 - Click the floors per hour to toggle
+
+#### Natural Warps + Foretelled Warps + Missed Warps Total (WT)
+
+- Displays the current natural/foretelled/non-warps total
+- Format: `{natural_warps}/{foretelled_warps}/{non_warps}` WT
+  - Example: `69/42/1 WT`
+- Only displays when at least one [Portal](https://soda-dungeon-2.fandom.com/wiki/The_Castle#Portals) has appeared
+- Displays a `-` for values that haven't been set yet
+- Click the warps per hour to toggle
 
 #### Gold per Hour (GPH)
 
@@ -75,7 +84,16 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
   - Example: `69 RPH`
 - Only displays when [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein) has leveled a relic
 - Displays after: `CPH`
-- Click the `GPH` or `CPH` line to toggle
+- Click the gold per hour/credits per line line to toggle
+
+#### Relics Total (RT)
+
+- Displays the current leveled relics total from [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein)
+- Format: `{relics_total} RT`
+  - Example: `123 RT`
+- Only displays when [Stein](https://soda-dungeon-2.fandom.com/wiki/Soda_Stein) has leveled a relic
+- Displays after: `CPH`
+- Click the relics per hour line to toggle
 
 #### Group Heals/Cleanses/Healing Fairies per Hour (HPH)
 
@@ -84,7 +102,16 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
   - Example: `15 HPH` or `15/8 HPH` or `-/8 HPH` or `0/8 HPH` or `-/-/1 HPH` or `<insert-variation-here>`
 - Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills#GroupHeal), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills#Cleanse), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
 - Displays a `-` for values that haven't been set yet
-- Click the `GPH` or `CPH` line to toggle
+- Click the gold per hour/credits per hour line to toggle
+
+#### Group Heals/Cleanses/Healing Fairies Total (HT)
+
+- Displays the current group heals, cleanses, and healing fairies total
+- Format: `{group_heals}/{cleanses}/{healing_fairies} HT`
+  - Example: `15 HT` or `15/8 HT` or `-/8 HT` or `0/8 HT` or `-/-/1 HT` or `<insert-variation-here>`
+- Only displays when you have [Group Healed](https://soda-dungeon-2.fandom.com/wiki/Skills#GroupHeal), [Cleansed](https://soda-dungeon-2.fandom.com/wiki/Skills#Cleanse), or [Healing Fairy](https://soda-dungeon-2.fandom.com/wiki/Soda_Fairy)
+- Displays a `-` for values that haven't been set yet
+- Click the heals per hour line to toggle
 
 #### Ambushes per Hour (APH)
 
@@ -94,6 +121,15 @@ The Adventure HUD has two types of features: `Always-on` and `Toggleable`. The `
 - Only displays when an [Ambush](https://soda-dungeon-2.fandom.com/wiki/Combat#Ambushes) has occurred
 - Displays after: `HPH`
 - Click the `GPH` or `CPH` line to toggle
+
+#### Ambushes Total (AT)
+
+- Displays the current ambushes total
+- Format: `{ambushes} AT`
+  - Example: `156 AT`
+- Only displays when an [Ambush](https://soda-dungeon-2.fandom.com/wiki/Combat#Ambushes) has occurred
+- Displays after: `HT`
+- Click the ambushes per hour line to toggle
 
 ## Adventure Results UI
 
